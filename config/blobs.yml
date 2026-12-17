@@ -1,4 +1,4 @@
-rootfs/cflinuxfs4-compat-1.344.0.tar.gz:
-  size: 479205872
-  object_id: 25cb8782-7d87-40db-7e44-c8030aeaf0eb
-  sha: sha256:b4ae1069d0435a7a8d0f06edba75a2ca72c513ccc367386877cca91081dba20d
+rootfs/cflinuxfs4-compat-1.345.0.tar.gz:
+  size: 479229751
+  object_id: aee7bae9-ab55-4f0d-4bb9-de6f8b843682
+  sha: sha256:a33a0cd81fdb8f56430e1b772eafe9ae64a865ca7f0f88bdd688ad343107bb5c
